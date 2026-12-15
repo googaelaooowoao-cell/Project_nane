@@ -1,23 +1,23 @@
 name: CI
-​on:
+on:
 push:
 branches: [ 'main' ]
 pull_request:
 branches: [ 'main' ]
 workflow_dispatch:
-​jobs:
+jobs:
 build:
 runs-on: ubuntu-latest
-​steps:
+steps:
 - uses: actions/checkout@v4
-​- name: Run a one-line script
+- name: Run a one-line script
 run: echo Hello, world!
-​- name: Run a multi-line script
+- name: Run a multi-line script
 run: |
-  echo Add other actions to build,
-  echo test, and deploy your project.
-​- name: Upload build output
+echo Add other actions to build,
+echo test, and deploy your project.
+- name: Upload build output
 uses: actions/upload-artifact@v4
 with:
 name: build-output
-path: path/to/output/
+​path: path/to/output/
